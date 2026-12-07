@@ -1,0 +1,30 @@
+{
+  "scan_interval": 5,
+  "port_timeout": 0.2,
+  "ports": {
+    "22": "SSH",
+    "23": "Telnet",
+    "53": "DNS",
+    "80": "HTTP",
+    "135": "RPC",
+    "139": "NetBIOS",
+    "443": "HTTPS",
+    "445": "SMB",
+    "3389": "RDP",
+    "3306": "MySQL",
+    "5432": "PostgreSQL",
+    "6379": "Redis",
+    "8000": "HTTP",
+    "8080": "HTTP",
+    "8081": "HTTP",
+    "8888": "Jupyter",
+    "11434": "Ollama",
+    "5000": "Flask",
+    "5678": "n8n",
+    "7860": "Gradio"
+  },
+  "show_offline": true,
+  "history_retention_days": 30,
+  "alert_cpu_threshold": 90,
+  "alert_ram_threshold": 90
+}
