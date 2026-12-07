@@ -1,5 +1,14 @@
 # Network Checker 3D
 
+
+
+<img width="1600" height="655" alt="network-checker-graph" src="https://github.com/user-attachments/assets/2572963f-adac-4961-b8a7-c203119fb720" />
+<img width="1600" height="655" alt="network-checker-graph (2)" src="https://github.com/user-attachments/assets/244e2753-0b66-4448-ac98-6c0b49e7ee14" />
+<img width="1600" height="655" alt="network-checker-graph (1)" src="https://github.com/user-attachments/assets/b8eb8e56-e64b-44d4-88ef-5e36bcf52a57" />
+<img width="1600" height="655" alt="network-checker-graph" src="https://github.com/user-attachments/assets/c5e2d246-328c-4a25-aec0-dea0c81543e4" />
+
+
+
 A local-first Windows network topology explorer. It opens immediately with the controller node, then safely enriches the graph in background using the local ARP cache and short, limited TCP checks. It is not an Internet scanner, packet sniffer, or credential tool.
 
 ## Run
